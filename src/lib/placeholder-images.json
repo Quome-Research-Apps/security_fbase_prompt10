@@ -1,3 +1,40 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "suburban-house",
+      "description": "A modern suburban house with a two-car garage.",
+      "imageUrl": "https://images.unsplash.com/photo-1572120360610-d971b9d7767c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzdWJ1cmJhbiUyMGhvdXNlfGVufDB8fHx8MTc2ODgzNTQwNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "suburban house"
+    },
+    {
+      "id": "city-apartment",
+      "description": "A stylish city apartment with a balcony view.",
+      "imageUrl": "https://images.unsplash.com/photo-1738688761832-b6be60fbba6e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjaXR5JTIwYXBhcnRtZW50fGVufDB8fHx8MTc2ODkzOTIzMHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "city apartment"
+    },
+    {
+      "id": "luxury-villa",
+      "description": "A luxury villa with a swimming pool.",
+      "imageUrl": "https://images.unsplash.com/photo-1717167398817-121e3c283dbb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxsdXh1cnklMjB2aWxsYXxlbnwwfHx8fDE3Njg5Mzg0NzF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "luxury villa"
+    },
+    {
+      "id": "cozy-cottage",
+      "description": "A cozy cottage in the countryside.",
+      "imageUrl": "https://images.unsplash.com/photo-1673752016565-b2c0387966a1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjb3p5JTIwY290dGFnZXxlbnwwfHx8fDE3Njg4NTg5NDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cozy cottage"
+    },
+    {
+      "id": "downtown-loft",
+      "description": "A spacious downtown loft with brick walls.",
+      "imageUrl": "https://images.unsplash.com/photo-1533776504084-745b43b9f04b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxkb3dudG93biUyMGxvZnR8ZW58MHx8fHwxNzY4OTQ2OTY0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "downtown loft"
+    },
+    {
+      "id": "beachfront-bungalow",
+      "description": "A beautiful beachfront bungalow.",
+      "imageUrl": "https://images.unsplash.com/photo-1766866574522-920761fc93b5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxiZWFjaGZyb250JTIwYnVuZ2Fsb3d8ZW58MHx8fHwxNzY4OTQ2OTY0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "beachfront bungalow"
+    }
+  ]
 }
